@@ -11,4 +11,4 @@
 - [Yourssu](https://yourssu.com/) | Backend Engineer (2025.09 ~ )
 
 ## Education
-Soongsil University, Computer Science & Engineering (2021 - )
+Soongsil University, Computer Science & Engineering (2021 ~ )
