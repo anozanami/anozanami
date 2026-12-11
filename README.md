@@ -5,6 +5,9 @@
 
 </div>
 
+- Operated Kubernetes infrastructure across AWS, GCP, and on-premises environments.
+- Automated infrastructure provisioning and application deployment using OpenTofu and Argo CD.
+
 ## Experience
 - [Asteromorph](https://asteromorph.com/) | Research Engineer (2026.07 ~ 12)
 - [Gauss Lab](http://gausslab.co.kr/) | Infrastructure Engineer (2025.06 ~ 08)
