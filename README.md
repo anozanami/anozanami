@@ -1,17 +1,19 @@
-﻿<div align="center">
+# Hi, I'm anozanami 👋
 
-<h2 align="left">Hi there I'm anozanami 👋</h2>
-</div>
+Infrastructure Engineer focused on Kubernetes, Cloud Infrastructure.
 
-- Operated Kubernetes infrastructure across AWS, GCP, and on-premises environments.
-- Automated infrastructure provisioning and application deployment using OpenTofu and Argo CD.
-
-<p><a href="https://anozanami.dev/about">resume</a> | <a href="https://anozanami.dev/articles">Blog</a> | <a href="https://www.linkedin.com/in/anozanami/">LinkedIn</a></p>
+[Resume](https://anozanami.dev/about) · [Blog](https://anozanami.dev/articles) · [LinkedIn](https://www.linkedin.com/in/anozanami/)
 
 ## Experience
-- [Asteromorph](https://asteromorph.com/) | Research Engineer (2026.07 ~ 12)
-- [Gauss Lab](http://gausslab.co.kr/) | Infrastructure Engineer (2025.06 ~ 08)
-- [Yourssu](https://yourssu.com/) | Backend Engineer (2025.09 ~ 2027.02)
+
+| Organization | Role | Period |
+|---|---|---|
+| [Asteromorph](https://asteromorph.com/) | Research Engineer | 2026.07 – 2026.12 |
+| [Yourssu](https://yourssu.com/) (Student Developer Club) | Backend Engineer | 2025.09 – Present |
+| [Gauss Lab](http://gausslab.co.kr/) | Infrastructure Engineer | 2025.06 – 2025.08 |
 
 ## Education
-Soongsil University, Computer Science & Engineering (2021.03 ~ 2027.02)
+
+**Soongsil University** — Computer Science & Engineering
+
+2021.03 – 2027.02 (Expected)
