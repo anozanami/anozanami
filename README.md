@@ -1,7 +1,7 @@
 ﻿<div align="center">
 
 <h2 align="left">Hi there I'm anozanami 👋</h2>
-<p><a href="https://anozanami.dev?source=copy_link">Blog</a> | <a href="https://www.linkedin.com/in/anozanami/">LinkedIn</a>
+<p><a href="https://anozanami.dev/about">resume</a> | <p><a href="https://anozanami.dev/articles">Blog</a> | <a href="https://www.linkedin.com/in/anozanami/">LinkedIn</a>
 
 </div>
 
