@@ -1,12 +1,12 @@
 ﻿<div align="center">
 
 <h2 align="left">Hi there I'm anozanami 👋</h2>
-<p><a href="https://anozanami.dev/about">resume</a> | <p><a href="https://anozanami.dev/articles">Blog</a> | <a href="https://www.linkedin.com/in/anozanami/">LinkedIn</a>
-
 </div>
 
 - Operated Kubernetes infrastructure across AWS, GCP, and on-premises environments.
 - Automated infrastructure provisioning and application deployment using OpenTofu and Argo CD.
+
+<p><a href="https://anozanami.dev/about">resume</a> | <a href="https://anozanami.dev/articles">Blog</a> | <a href="https://www.linkedin.com/in/anozanami/">LinkedIn</a></p>
 
 ## Experience
 - [Asteromorph](https://asteromorph.com/) | Research Engineer (2026.07 ~ 12)
