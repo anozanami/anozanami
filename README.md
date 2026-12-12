@@ -1,6 +1,6 @@
 # Hi, I'm anozanami 👋
 
-Infrastructure Engineer focused on Kubernetes, Cloud Infrastructure.
+Infrastructure Engineer focused on Kubernetes and cloud infrastructure.
 
 [Resume](https://anozanami.dev/about) · [Blog](https://anozanami.dev/articles) · [LinkedIn](https://www.linkedin.com/in/anozanami/)
 
@@ -8,9 +8,9 @@ Infrastructure Engineer focused on Kubernetes, Cloud Infrastructure.
 
 | Organization | Role | Period |
 |---|---|---|
-| [Asteromorph](https://asteromorph.com/) | Research Engineer | 2026.07 – 2026.12 |
-| [Yourssu](https://yourssu.com/) (Student Developer Club) | Backend Engineer | 2025.09 – Present |
+| [Asteromorph](https://asteromorph.com/) | Research Engineer Intern | 2026.07 – 2026.12 |
 | [Gauss Lab](http://gausslab.co.kr/) | Infrastructure Engineer | 2025.06 – 2025.08 |
+| [Yourssu](https://yourssu.com/) (Student Developer Club) | Backend Engineer | 2025.09 – Present |
 
 ## Education
 
