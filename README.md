@@ -1,6 +1,6 @@
 # Hi, I'm anozanami 👋
 
-Infrastructure Engineer focused on Kubernetes and cloud infrastructure.
+Infrastructure Engineer focused on Kubernetes and Cloud infrastructure.
 
 [Resume](https://anozanami.dev/about) · [Blog](https://anozanami.dev/articles) · [LinkedIn](https://www.linkedin.com/in/anozanami/)
 
